@@ -21,7 +21,7 @@ hr { margin: 3em 0; border: 0; border-top: 5px solid #cb4b45; }
 <ul>
 <li>You play without an account, and we have no server that receives data about you.</li>
 <li>Your progress is a file on your own device.</li>
-<li>Ads come from Unity, which does collect device data. The game asks you first, and you can change your mind.</li>
+<li>Ads come from Unity, which does collect device data. The game asks you first, and you can change your mind. In Brazil it only tells you, because it does not allow personalized ads there.</li>
 </ul>
 
 <h2>What the game keeps on your device</h2>
@@ -45,13 +45,14 @@ hr { margin: 3em 0; border: 0; border-top: 5px solid #cb4b45; }
 <p>Octoheads does not receive this list of data about each person. We see totals, such as how many ads were shown and how much they earned.</p>
 
 <h2>Your answer about ads</h2>
-<p>The first time you open the game, before the ad service starts, a screen asks whether your device data may be used for ads that match your interests. Accept and Decline have the same size, and the game plays the same either way.</p>
+<p>The first time you open the game, before the ad service starts, a screen tells you about the ads. Outside Brazil, it asks whether your device data may be used for ads that match your interests. Accept and Decline have the same size, and the game plays the same either way.</p>
 <ul>
 <li><b>If you accept,</b> ads may be personalized.</li>
 <li><b>If you decline in the European Economic Area, the United Kingdom or Switzerland,</b> the ad service does not start. You see no ads and there are no reward videos. To know this, the game looks at the country and time zone set on the device. It does this on the device itself and does not use your location. If the time zone cannot be read, this same rule is used.</li>
+<li><b>In Brazil,</b> there is no question, because the game never allows personalized ads there: it tells Unity that personalization is not allowed and that your data must not be sold or shared. Ads still appear, and the data needed to show them is still processed. The game recognizes Brazil by the country or time zone set on the device. In a European time zone, the European rule above applies.</li>
 <li><b>If you decline elsewhere,</b> ads still appear, but the game tells Unity that you did not allow personalization and that your data must not be sold or shared. The data needed to show them is still processed.</li>
 </ul>
-<p>To change your answer, open Settings &gt; Personalized ads. If the ad service was already running, close and reopen the game.</p>
+<p>To change your answer, open Settings &gt; Personalized ads (this option does not appear in Brazil). If the ad service was already running, close and reopen the game.</p>
 
 <h2>How to delete data</h2>
 <ul>
@@ -69,6 +70,7 @@ hr { margin: 3em 0; border: 0; border-top: 5px solid #cb4b45; }
 <li><b>Vibration:</b> a short response when a piece fits.</li>
 <li><b>Internet and network state:</b> to load ads. The game itself works offline.</li>
 <li><b>Advertising ID and Android ad services:</b> only in versions with ads, for the uses described above.</li>
+<li><b>Keep the device awake, start with the device and foreground service</b> (WAKE_LOCK, RECEIVE_BOOT_COMPLETED and FOREGROUND_SERVICE): only in versions with ads. They come with the ad service, for its background tasks.</li>
 </ul>
 
 <h2>Age</h2>
@@ -87,7 +89,7 @@ hr { margin: 3em 0; border: 0; border-top: 5px solid #cb4b45; }
 <ul>
 <li>Você joga sem cadastro, e não temos servidor que receba dados seus.</li>
 <li>O seu progresso é um arquivo no seu próprio aparelho.</li>
-<li>Os anúncios vêm da Unity, que coleta dados do aparelho. O jogo pergunta antes, e você pode mudar de ideia.</li>
+<li>Os anúncios vêm da Unity, que coleta dados do aparelho. O jogo pergunta antes, e você pode mudar de ideia. No Brasil ele só avisa, porque aqui não permite anúncios personalizados.</li>
 </ul>
 
 <h2>O que o jogo guarda no seu aparelho</h2>
@@ -111,13 +113,14 @@ hr { margin: 3em 0; border: 0; border-top: 5px solid #cb4b45; }
 <p>A Octoheads não recebe essa lista de dados de cada pessoa. Vemos totais, como quantos anúncios foram mostrados e quanto renderam.</p>
 
 <h2>A sua resposta sobre anúncios</h2>
-<p>Na primeira vez que você abre o jogo, antes de o serviço de anúncios iniciar, uma tela pergunta se os dados do aparelho podem ser usados para anúncios do seu interesse. Aceitar e Recusar têm o mesmo tamanho, e o jogo é igual nos dois casos.</p>
+<p>Na primeira vez que você abre o jogo, antes de o serviço de anúncios iniciar, uma tela fala dos anúncios. Fora do Brasil, ela pergunta se os dados do aparelho podem ser usados para anúncios do seu interesse. Aceitar e Recusar têm o mesmo tamanho, e o jogo é igual nos dois casos.</p>
 <ul>
 <li><b>Se você aceitar,</b> os anúncios podem ser personalizados.</li>
 <li><b>Se recusar no Espaço Econômico Europeu, no Reino Unido ou na Suíça,</b> o serviço de anúncios não inicia. Você não vê anúncios e não há vídeos com prêmio. Para saber disso, o jogo olha o país e o fuso horário configurados no aparelho. Isso acontece no próprio aparelho, sem usar a sua localização. Se o fuso não puder ser lido, vale essa mesma regra.</li>
+<li><b>No Brasil,</b> não há pergunta, porque o jogo nunca permite anúncios personalizados: ele avisa à Unity que a personalização não é permitida e que os seus dados não devem ser vendidos nem compartilhados. Os anúncios aparecem, e os dados necessários para mostrá-los ainda são tratados. O jogo reconhece o Brasil pelo país ou pelo fuso horário configurado no aparelho. Com fuso da Europa, vale a regra europeia acima.</li>
 <li><b>Se recusar em outro lugar,</b> os anúncios continuam, mas o jogo avisa à Unity que você não permitiu a personalização e que os seus dados não devem ser vendidos nem compartilhados. Os dados necessários para mostrá-los ainda são tratados.</li>
 </ul>
-<p>Para mudar a resposta, abra Ajustes &gt; Anúncios personalizados. Se o serviço de anúncios já estava funcionando, feche e abra o jogo.</p>
+<p>Para mudar a resposta, abra Ajustes &gt; Anúncios personalizados (essa opção não aparece no Brasil). Se o serviço de anúncios já estava funcionando, feche e abra o jogo.</p>
 
 <h2>Como apagar dados</h2>
 <ul>
@@ -135,6 +138,7 @@ hr { margin: 3em 0; border: 0; border-top: 5px solid #cb4b45; }
 <li><b>Vibração:</b> um toque curto quando a peça encaixa.</li>
 <li><b>Internet e estado da rede:</b> para carregar anúncios. O jogo em si funciona sem internet.</li>
 <li><b>ID de publicidade e serviços de anúncios do Android:</b> só nas versões com anúncios, para os usos descritos acima.</li>
+<li><b>Manter o aparelho ativo, iniciar com o aparelho e serviço em primeiro plano</b> (WAKE_LOCK, RECEIVE_BOOT_COMPLETED e FOREGROUND_SERVICE): só nas versões com anúncios. Vêm com o serviço de anúncios, para tarefas em segundo plano.</li>
 </ul>
 
 <h2>Idade</h2>
